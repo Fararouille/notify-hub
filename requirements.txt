@@ -1,0 +1,14 @@
+# --- Web framework ---
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+
+# --- Validation & config ---
+pydantic>=2.7,<3.0
+pydantic-settings>=2.3,<3.0
+python-dotenv>=1.0,<2.0
+
+# --- HTTP client used by the webhook channel ---
+httpx>=0.27,<1.0
+
+# --- Tests / CI ---
+pytest>=8.0,<9.0

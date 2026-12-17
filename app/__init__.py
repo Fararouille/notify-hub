@@ -1,0 +1,3 @@
+"""
+Notify Hub application package.
+"""
